@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+venv/
+env/
+.env
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+
+# Data & Models
+# keeping data/*.csv but ignoring large models if preferred, though user might want to keep them.
+# For now, let's ignore the large pickle files to keep repo light, 
+# since we have the scripts to regenerate them.
+data/models/*.pkl
+
+# Outputs
+output_tasks.json
+*.mp3
+*.wav
+
+# IDEs
+.vscode/
+.idea/

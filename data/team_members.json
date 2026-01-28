@@ -1,0 +1,48 @@
+[
+    {
+        "name": "Sakshi",
+        "role": "Frontend Developer",
+        "skills": [
+            "React",
+            "JavaScript",
+            "UI bugs",
+            "Frontend",
+            "Components"
+        ]
+    },
+    {
+        "name": "Mohit",
+        "role": "Backend Engineer",
+        "skills": [
+            "Database",
+            "APIs",
+            "Performance optimization",
+            "Backend",
+            "Server",
+            "Latency"
+        ]
+    },
+    {
+        "name": "Arjun",
+        "role": "UI/UX Designer",
+        "skills": [
+            "Figma",
+            "User flows",
+            "Mobile design",
+            "UI/UX",
+            "Prototype",
+            "Wireframe"
+        ]
+    },
+    {
+        "name": "Lata",
+        "role": "QA Engineer",
+        "skills": [
+            "Testing",
+            "Automation",
+            "Quality assurance",
+            "Bug report",
+            "Test cases"
+        ]
+    }
+]
